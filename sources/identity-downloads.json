@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://www.cs.stanford.edu/people/ron-fedkiw",
+    "file": "stanford-cs.html",
+    "sha256": "234d9860152b5f6f40450609df111ed7ed0538079bead71a11415c9651e12ca5"
+  },
+  {
+    "url": "https://physbam.stanford.edu/",
+    "file": "homepage.html",
+    "sha256": "ebf08cb34abea9d69a3c7724e83967c8efad0d462d95a019355c9aa0d401d5e4"
+  }
+]

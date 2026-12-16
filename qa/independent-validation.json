@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "protocol_precision_deviation": "Executed condition priority inherits NumPy scalar base precision; recorded binary64 policy intent requires separate deterministic arithmetic review. This validator validates the original as executed, not protocol compliance.",
+  "method": "Exact Fraction discriminant, independent100-digit Decimal square root, independent derivative-error/summary/budget recalculation; analytic Newton derivative recurrence for source-equation sweep. No collector imports.",
+  "cases": 1920,
+  "source_equation_rows": 363,
+  "source_equation_max_backprop_recurrence_relative_disagreement": 4.365574704550214e-16,
+  "primary_difference": -140,
+  "failures": {
+    "base_implicit": 1070,
+    "base_backprop": 1070,
+    "stable64": 0,
+    "residual": 730,
+    "condition": 590,
+    "random": 779
+  },
+  "checks": {
+    "all_frozen_hashes_unchanged": true,
+    "represented_polynomial_oracle_agreement": true,
+    "all_policy_selections_and_budgets": true,
+    "all_failure_labels_and_summaries": true
+  },
+  "scope_limits": [
+    "Not a fresh PyTorch execution or author implementation replication",
+    "Priority proxies are not rigorous interval certificates",
+    "Authored finite coefficient grid; no population or physical collision claim"
+  ]
+}

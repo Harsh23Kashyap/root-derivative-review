@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "scope": "Independent native-Python binary64 priority arithmetic, exact-budget selection and100-digit Decimal/Fraction failure labels; all1920cases. Original measurement not rerun.",
+  "corrected_policy_selection_set_identical_to_first": true,
+  "all_derivatives_and_failure_labels_identical_to_first": true,
+  "primary_difference": -140,
+  "condition_failures": 590,
+  "residual_failures": 730,
+  "stable64_failures": 0,
+  "protocol_precision_deviation_preserved": true,
+  "fresh_replication": false
+}

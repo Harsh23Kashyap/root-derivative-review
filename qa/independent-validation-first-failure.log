@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/ron-fedkiw/study/validate.py", line 83, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/ron-fedkiw/study/validate.py", line 47, in main
+    assert row['residual_priority']==rp and row['condition_priority']==cp
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-16T08:04:36.851126+00:00",
+  "cases": 1920,
+  "source_equation_rows": 363,
+  "cpu_only": true,
+  "threads": 1,
+  "seconds_limit": 900,
+  "primary": "Condition-aware minus residual-only derivative failures at fixed25percent recomputation per precision",
+  "files": {
+    "PROTOCOL.md": "e282b79feaf0e2bdeaad030932c75172ae0fec23642683b7df55ea05c9cd4d17",
+    "CASES.json": "a07974c6dddf99c251ceee68cc8beb4585a0d320e8624494aba1a38221e7d227",
+    "study/collect.py": "5ab914f49403d99be2c9b38ee43c337406e69940f27ab1f3bf6d1778ef984ba1",
+    "study/prepare_cases.py": "c5793b4b518ce1caba92b76454fb6379615da67fa8b5643aba70585ef0ff9b8a",
+    "SOURCE_READING.md": "f568708f9d27821893128235bb6fac78c18777f5bcf6a75921cee7c3420bd8b4",
+    "READING_PROGRESS.json": "c492068968305ebc382db2203bfe9e54c34c289610c8325bdf33e7578ccadf7c",
+    "sources/paper-download.json": "4175880b54166a65e8ddc7cbd53c6a4a0bf2a477bd0744f340b1a5c8d4720784",
+    "sources/identity-downloads.json": "2a73447282753361b4f84ced9c8cb378ee119b86ec04f7e5815cc944cbeb8fb9",
+    "sources/github-title-search.json": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "qa/analytic-unit-check.json": "f5d8128d540362ccfa9f47d45b3596a9e5c768b2fbf6a6dbf023afdf5061a8cd",
+    "qa/environment.json": "0eb7e95d6adc9d30c411610481c6c7314dae2392c348d05aec4b0ceb065202b2"
+  }
+}

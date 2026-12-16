@@ -1,0 +1,21 @@
+# Discontinuous root-finding — complete source reading
+
+Read16December2026. Author preprint https://physbam.stanford.edu/papers/stanford2023-04.pdf datedMay16,2023,79pages,4643layoutlines to EOF, including85references and AppendicesA/B. All46figures on37pages reviewed qualitatively in10contact sheets; all24tables read in text. Figure traces were not digitized. Paper hash in sources/paper-download.json. Author homepage lists JCP497,112624(2024); final journal text has not been obtained or equated with this preprint. Reading is not independent proof verification or reproduction.
+
+## Main mathematical distinctions
+
+The source separates solving a polynomial robustly from differentiating its roots. A small root error does not ensure a small derivative error near repeated roots (Figures1/2, equations41–43). Differentiating a robust nondifferentiable solver can differ from differentiating its governing equation. Implicit differentiation also requires a nonsingular root Jacobian; it does not remove genuine non-removable singularities. Clamped derivatives in degenerate cases are bounded search-direction surrogates, not exact finite derivatives of a nonsimple root.
+
+Section2normalizes polynomial coefficients and gives the chain-rule correction; do not call coefficient normalization our extension. The quadratic canonical transform in66keeps a-to-zero behavior explicit; branch identity and sign conventions are essential, including finite versus clamped unbounded roots. Sections7/8show a real-part-only target can falsely accept a complex root; the objective must include the relevant imaginary component. The source already tests clipped derivatives and parallel/orthogonal splitting (equation65). It shows smaller clipping values can improve or prevent convergence depending on the case (Figures17/18), so do not promise clipping always helps.
+
+The cubic source includes a robust Newton/bisection root solver, reciprocal-polynomial fallback, zero-leading-coefficient limits, distinct real/complex branches, a new canonical form that separates tangential and merging directions, and bounded evaluation formulas. Root labels must track branch changes as degree changes or complex roots merge. Finite values at1e150represent capped unbounded roots; do not present them as genuine finite roots. Appendices report Adam late oscillations and L-BFGS failures on selected examples, not a theorem that either optimizer always fails. The source's broad rhetoric about autodifferentiation is not our experimental conclusion.
+
+## Reproduction and useful extension to prepare
+
+Reimplement the source's explicit one-parameter Newton/root-derivative comparisons with a stated initial guess, tolerances and precisions. No author raw arrays or implementation for this exact paper located yet; exact figure-trace replication is unproven. Independently computed algebraic examples must be labeled such, not a cloth or real-world collision dataset.
+
+Potential extension: a condition-aware precision/review policy under the same escalation budget as a residual-only policy. Test whether it catches unreliable derivatives missed by value-accuracy checks, retaining a strong stable closed-form solver/implicit-Jacobian control. Freeze cases and metrics before measuring. High-precision oracle must solve the actual represented floating-point coefficients, separately from intended decimal coefficients, so coefficient rounding is not incorrectly blamed on differentiation. Repeated roots have no unique finite derivative; count abstention and invalid finite answers separately. No policy may win by rejecting everything. This proposal is UNRUN and not a demonstrated advance.
+
+Application: a root/gradient review desk showing actual saved cases, branch identity, residual, derivative conditioning, precision costs and source-bound exports. Animate genuine saved iteration traces or parameter paths; do not turn a complex mathematical root into a claimed physical collision. Full continuous-collision constraints need time interval and geometric inclusion checks beyond polynomial coplanarity.
+
+No code, study protocol freeze, scientific outputs, website, repository publication or outreach yet. RonDrorMPScollection remains separate; any new numeric work here must use CPU without model inference.

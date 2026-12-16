@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "scope": "Analytic hand-checkable fixtures only; no1920-case grid measurements or source-equation sweep executed",
+  "checks": [
+    "distinct real root and dc derivative",
+    "complex conjugate target and derivative",
+    "repeated root undefined treatment",
+    "stable formula",
+    "Newton20simple-root convergence"
+  ]
+}

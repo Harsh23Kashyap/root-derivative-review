@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "started": 1797408277.737761,
+  "freeze_sha256": "12d09f20e08287c92dcc977cd38745c54ba5ad23b0d2777aeeb69343df296d7b",
+  "gpu_used": false,
+  "model_inference": false,
+  "cases": 1920,
+  "source_equation_rows": 363,
+  "torch": "2.15.0",
+  "numpy": "2.4.6",
+  "mpmath": "1.3.0",
+  "elapsed_seconds": 0.484468936920166,
+  "ended": 1797408278.222236
+}

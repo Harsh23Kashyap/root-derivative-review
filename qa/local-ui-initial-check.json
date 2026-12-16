@@ -1,0 +1,26 @@
+{
+  "scope": "Native local initial desktop checks only",
+  "loaded_cases": 1920,
+  "fix_filter_count": 415,
+  "regression_filter_count_expected": 275,
+  "case_next_previous_note_retained": true,
+  "screenshots_visually_reviewed": [
+    "opening",
+    "case review"
+  ],
+  "not_yet_verified": [
+    "all filter combinations",
+    "export file contents",
+    "keyboard",
+    "error recovery",
+    "hosted release",
+    "spoken screen reader"
+  ],
+  "initial_label_locator_failure": "getByLabel no matches; native accessible combobox role worked",
+  "phone_width": 390,
+  "phone_document_width": 390,
+  "regression_filter_count_observed": 275,
+  "playback": "saved steps advance to20 and stop",
+  "export": "download event observed; browser returned null path so file contents not verified",
+  "browser_error_logs": []
+}
