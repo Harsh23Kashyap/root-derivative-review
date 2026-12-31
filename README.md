@@ -1,5 +1,7 @@
 # Root / derivative review
 
+[Open the interactive study](https://harsh23kashyap.github.io/root-derivative-review/)
+
 A saved-computation review desk after Johnson and Fedkiw's discontinuous root-finding work. Inspect 1,920 authored quadratic cases, Newton trajectories, represented coefficients and derivative assessments.
 
 Condition-priority recomputation leaves 590 failures versus 730 for residual priority at the same 25% budget, with 415 fixes and 275 regressions. The stable binary64 control has zero failures. This is a finite-grid diagnostic, not a general solver advance.
